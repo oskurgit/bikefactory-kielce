@@ -1,0 +1,7 @@
+node_modules/
+.env
+.claude/
+
+# Nieużywane przez stronę pliki źródłowe
+rower animacja 4k.mp4
+frames_1280_orig/
